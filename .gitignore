@@ -1,0 +1,19 @@
+# Airflow
+logs/
+plugins/
+
+# Project Data
+data/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+env/
+.env
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
